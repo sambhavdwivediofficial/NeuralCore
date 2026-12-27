@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/images/logo.png" />
+  <img src="docs/assets/images/logo.png" width="420" alt="NeuralCore" />
 </p>
 
 <p align="center">
@@ -7,18 +7,18 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sambhavdwivedi/neuralcore/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-All%20Rights%20Reserved-red.svg?style=flat-square" alt="License" /></a>
+  <a href="https://github.com/sambhavdwivediofficial/NeuralCore/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg?style=flat-square" alt="License" /></a>
 
-  <img src="https://img.shields.io/badge/Python-3.11+-blue.svg?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Python-3.11+-3776AB.svg?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/FastAPI-0.110-009688.svg?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Rust-Engine-orange.svg?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Rust-Engine-DEA584.svg?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
 
   <img src="https://img.shields.io/badge/Vector%20Stores-6%20Backends-informational.svg?style=flat-square" alt="Vector Stores" />
   <img src="https://img.shields.io/badge/Embeddings-Multi%20Provider-00CED1.svg?style=flat-square" alt="Embeddings" />
 
   <img src="https://img.shields.io/badge/Docker-Ready-2496ED.svg?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Kubernetes-Native-326CE5.svg?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Terraform-Supported-844FBA.svg?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Terraform-Supported-7B42BC.svg?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
   <img src="https://img.shields.io/badge/Deployment-Cloud%20Native-1E90FF.svg?style=flat-square" alt="Deployment" />
 
   <img src="https://img.shields.io/badge/Monitoring-Prometheus%20%2B%20Grafana-E6522C.svg?style=flat-square" alt="Monitoring" />
@@ -338,16 +338,16 @@ NeuralCore is designed to serve a broad range of deployment scenarios:
 
 Full documentation covers every subsystem in depth:
 
-- [Architecture Overview](docs/architecture.md)
-- [API Reference](docs/api.md)
-- [Ingestion Guide](docs/ingestion.md)
-- [Retrieval Guide](docs/retrieval.md)
-- [Agent System](docs/agents.md)
-- [Memory Architecture](docs/memory.md)
-- [Embedding Configuration](docs/embeddings.md)
-- [SDK Reference](docs/sdk.md)
-- [Security Model](docs/security.md)
-- [Deployment Guide](docs/deployment.md)
+- [`Architecture Overview`](docs/architecture.md)
+- [`API Reference`](docs/api.md)
+- [`Ingestion Guide`](docs/ingestion.md)
+- [`Retrieval Guide`](docs/retrieval.md)
+- [`Agent System`](docs/agents.md)
+- [`Memory Architecture`](docs/memory.md)
+- [`Embedding Configuration`](docs/embeddings.md)
+- [`SDK Reference`](docs/sdk.md)
+- [`Security Model`](docs/security.md)
+- [`Deployment Guide`](docs/deployment.md)
 
 ---
 
@@ -361,11 +361,13 @@ The ROADMAP document tracks the specific milestones and timelines for upcoming r
 
 ## License
 
-Copyright (c) 2026 Sambhav Dwivedi. All Rights Reserved.
+Copyright (c) 2026 Sambhav Dwivedi. Licensed under the Apache License, Version 2.0.
 
-This software and its source code are proprietary. No part of this codebase may be reproduced, distributed, modified, or used in any form without the express written permission of the author. Unauthorized use, copying, or distribution of this software is strictly prohibited.
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use this codebase except in compliance with the License. You may obtain a copy of the License at [`http://www.apache.org/licenses/LICENSE-2.0`](http://www.apache.org/licenses/LICENSE-2.0).
 
-See the [LICENSE](LICENSE) file for full terms.
+Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+
+See the [`LICENSE`](LICENSE) file for full terms.
 
 ---
 
@@ -373,8 +375,8 @@ See the [LICENSE](LICENSE) file for full terms.
 
 NeuralCore is designed and built by **Sambhav Dwivedi** — an AI engineer focused on unifying retrieval, memory, reasoning, agents, and intelligence into a unified AI infrastructure platform.
 
-- Website: [Sambhav Dwivedi](https://www.sambhavdwivedi.in)
-- LinkedIn: [Sambhav Dwivedi](https://www.linkedin.com/in/sambhavdwivedi)
+- Website: [`Sambhav Dwivedi`](https://www.sambhavdwivedi.in)
+- LinkedIn: [`Sambhav Dwivedi`](https://www.linkedin.com/in/sambhavdwivedi)
 
 ---
 

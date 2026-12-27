@@ -611,4 +611,4 @@ for case in eval_queries:
 
 ---
 
-*Full source code: [github.com/neuralcore-ai/examples/tree/main/enterprise-search](https://github.com/neuralcore-ai/examples/tree/main/enterprise-search)*
+*Full source code: [`github.com/neuralcore-ai/examples/tree/main/enterprise-search`](https://github.com/neuralcore-ai/examples/tree/main/enterprise-search)*

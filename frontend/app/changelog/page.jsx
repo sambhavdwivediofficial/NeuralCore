@@ -262,7 +262,7 @@ const RELEASES = [
         title: 'Foundation',
         icon: GitCommit,
         items: [
-          'GitHub repository initialized (All Rights Reserved license)',
+          'GitHub repository initialized (Apache-2.0 license)',
           'Project scope documented — 27+ ingestion, 8 chunkers, 6 vector stores, 8 LLM providers, 5-layer memory',
           'Rust version pinned (edition 2021)',
           'CI/CD pipeline framework ready (GitHub Actions)',

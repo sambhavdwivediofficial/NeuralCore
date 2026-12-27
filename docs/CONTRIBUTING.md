@@ -374,9 +374,9 @@ By submitting a contribution to NeuralCore, you agree that:
 
 1. Your contribution is your original work or you have the right to submit it
 2. You grant the project owner (Sambhav Dwivedi) a perpetual, worldwide, non-exclusive, royalty-free license to use, modify, and distribute your contribution as part of the NeuralCore project
-3. Your contribution does not introduce any code that is incompatible with the project's proprietary license
+3. Your contribution does not introduce any code that is incompatible with the Apache License, Version 2.0.
 
-NeuralCore is proprietary software. All Rights Reserved. Contributing to the project does not grant you any ownership, usage rights, or license to the project beyond the act of contributing itself.
+NeuralCore is licensed under the [`Apache License, Version 2.0`](../LICENSE).
 
 ---
 
@@ -385,5 +385,5 @@ Thank you for taking the time to read this document in full. Thoughtful, well-pr
 ---
 <div align="center">
   
-*NeuralCore Contributing Guide — Copyright (c) 2026 Sambhav Dwivedi. All Rights Reserved.*
+*NeuralCore Contributing Guide — Copyright (c) 2026 Sambhav Dwivedi. Licensed under Apache-2.0.*
 </div>

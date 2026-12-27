@@ -118,7 +118,7 @@ export function LandingFooter() {
 
         <div className="mt-10 pt-6 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-xs text-muted-foreground">
-            © {new Date().getFullYear()} NeuralCore. All rights reserved.
+            © {new Date().getFullYear()} NeuralCore. Licensed under Apache-2.0.
           </p>
           <p className="text-xs text-muted-foreground">
             Built & Maintained by{' '}

@@ -5,7 +5,7 @@
 
 All notable changes to the NeuralCore platform are documented here in reverse chronological order.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+The format is based on [`Keep a Changelog`](https://keepachangelog.com/en/1.0.0/), and this project adheres to [`Semantic Versioning`](https://semver.org/spec/v2.0.0.html).
 
 ---
 
@@ -404,7 +404,7 @@ This marks the first production-ready release of NeuralCore — a complete, ente
 ### Project Structure Established
 
 #### Added
-- GitHub repository initialized (All Rights Reserved license)
+- GitHub repository initialized (Apache-2.0 license)
 - Project scope documented (27+ ingestion, 8 chunkers, 6 vector stores, 8 LLM providers, 5-layer memory)
 - Rust version pinned (edition 2021)
 - CI/CD pipeline framework ready (GitHub Actions ready for integration)
@@ -532,4 +532,4 @@ Before releasing:
 
 **Last Updated:** 2026-06-16 (Backend v1.1.0-dev in progress)
 **Maintainer:** Sambhav Dwivedi
-**License:** All Rights Reserved
+**License:** Apache-2.0

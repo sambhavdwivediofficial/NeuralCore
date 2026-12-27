@@ -10,21 +10,21 @@ Read this document in full before opening an issue or submitting a pull request.
 
 ## Table of Contents
 
-- [Who Should Contribute](#who-should-contribute)
-- [Before You Start](#before-you-start)
-- [Types of Contributions](#types-of-contributions)
-- [Development Environment](#development-environment)
-- [Architecture Orientation](#architecture-orientation)
-- [Contribution Process](#contribution-process)
-- [Code Standards](#code-standards)
-- [Testing Requirements](#testing-requirements)
-- [Documentation Requirements](#documentation-requirements)
-- [Commit Standards](#commit-standards)
-- [Pull Request Standards](#pull-request-standards)
-- [Review Process](#review-process)
-- [Subsystem-Specific Guidelines](#subsystem-specific-guidelines)
-- [What Will Not Be Accepted](#what-will-not-be-accepted)
-- [License Agreement](#license-agreement)
+- [`Who Should Contribute`](#who-should-contribute)
+- [`Before You Start`](#before-you-start)
+- [`Types of Contributions`](#types-of-contributions)
+- [`Development Environment`](#development-environment)
+- [`Architecture Orientation`](#architecture-orientation)
+- [`Contribution Process`](#contribution-process)
+- [`Code Standards`](#code-standards)
+- [`Testing Requirements`](#testing-requirements)
+- [`Documentation Requirements`](#documentation-requirements)
+- [`Commit Standards`](#commit-standards)
+- [`Pull Request Standards`](#pull-request-standards)
+- [`Review Process`](#review-process)
+- [`Subsystem-Specific Guidelines`](#subsystem-specific-guidelines)
+- [`What Will Not Be Accepted`](#what-will-not-be-accepted)
+- [`License Agreement`](#license-agreement)
 
 ---
 
@@ -372,11 +372,11 @@ The following types of contributions will be closed without review:
 
 By submitting a contribution to NeuralCore, you agree that:
 
-1. Your contribution is your original work or you have the right to submit it
-2. You grant the project owner (Sambhav Dwivedi) a perpetual, worldwide, non-exclusive, royalty-free license to use, modify, and distribute your contribution as part of the NeuralCore project
-3. Your contribution does not introduce any code that is incompatible with the project's proprietary license
+1. Your contribution is your original work or you have the right to submit it.
+2. Unless explicitly stated otherwise, your contribution is licensed under the terms of the Apache License, Version 2.0, without any additional terms or conditions.
+3. Your contribution does not introduce any code that is incompatible with the Apache License, Version 2.0.
 
-NeuralCore is proprietary software. All Rights Reserved. Contributing to the project does not grant you any ownership, usage rights, or license to the project beyond the act of contributing itself.
+NeuralCore is licensed under the [`Apache License, Version 2.0`](LICENSE).
 
 ---
 
@@ -385,5 +385,5 @@ Thank you for taking the time to read this document in full. Thoughtful, well-pr
 ---
 <div align="center">
   
-*NeuralCore Contributing Guide — Copyright (c) 2026 Sambhav Dwivedi. All Rights Reserved.*
+*NeuralCore Contributing Guide — Copyright (c) 2026 Sambhav Dwivedi. Licensed under Apache-2.0.*
 </div>

@@ -25,6 +25,7 @@ NeuralCore is a production-grade AI infrastructure platform designed for enterpr
   - [Infrastructure Security](#infrastructure-security)
 - [Security Configuration for Production Operators](#security-configuration-for-production-operators)
 - [Known Limitations and Accepted Risks](#known-limitations-and-accepted-risks)
+- [Security Changelog](#security-changelog)
 
 ---
 
@@ -52,6 +53,7 @@ Report vulnerabilities directly to the project author:
 - **Sambhav Dwivedi**
 - Website: [Sambhav Dwivedi](https://www.sambhavdwivedi.in)
 - LinkedIn: [Sambhav Dwivedi](https://www.linkedin.com/in/sambhavdwivedi)
+- Email: [sambhavdwivedi@outlook.com](mailto:sambhavdwivedi@outlook.com)
 
 **What to include in your report:**
 
@@ -323,5 +325,5 @@ Security-significant changes are documented here in addition to the main CHANGEL
 
 ---
 
-*NeuralCore Security Policy — Copyright (c) 2026 Sambhav Dwivedi. All Rights Reserved.*
+*NeuralCore Security Policy — Copyright (c) 2026 Sambhav Dwivedi. Licensed under Apache-2.0.*
 </div>

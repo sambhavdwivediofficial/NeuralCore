@@ -6,48 +6,48 @@
 
 ## Table of Contents
 
-- [System Overview](#system-overview)
-- [Architectural Principles](#architectural-principles)
-- [High-Level Architecture](#high-level-architecture)
-- [Subsystem Architecture](#subsystem-architecture)
-  - [API Gateway Layer](#api-gateway-layer)
-  - [Model Gateway](#model-gateway)
-  - [Ingestion Pipeline](#ingestion-pipeline)
-  - [Preprocessing Layer](#preprocessing-layer)
-  - [Chunking System](#chunking-system)
-  - [Embedding Layer](#embedding-layer)
-  - [Vector Store Abstraction](#vector-store-abstraction)
-  - [Retrieval Engine](#retrieval-engine)
-  - [Reranking Layer](#reranking-layer)
-  - [Prompt Engine](#prompt-engine)
-  - [Memory Architecture](#memory-architecture)
-  - [Knowledge Graph and GraphRAG](#knowledge-graph-and-graphrag)
-  - [Agent System](#agent-system)
-  - [Agent Runtime](#agent-runtime)
-  - [Agent Communication Layer](#agent-communication-layer)
-  - [Agent-to-Agent Protocol (A2A)](#agent-to-agent-protocol-a2a)
-  - [Workflow Orchestration](#workflow-orchestration)
-  - [Tool Framework](#tool-framework)
-  - [Model Context Protocol (MCP)](#model-context-protocol-mcp)
-  - [Fine-Tuning Pipeline](#fine-tuning-pipeline)
-  - [Distributed Training Infrastructure](#distributed-training-infrastructure)
-  - [Multi-Tenancy System](#multi-tenancy-system)
-  - [Billing and Monetization](#billing-and-monetization)
-  - [Evaluation Framework](#evaluation-framework)
-  - [Background Processing](#background-processing)
-  - [Plugin Ecosystem](#plugin-ecosystem)
-  - [Rust Performance Engine](#rust-performance-engine)
-  - [Monitoring and Observability](#monitoring-and-observability)
-  - [Authentication and Authorization](#authentication-and-authorization)
-  - [Database Layer](#database-layer)
-  - [Frontend Application](#frontend-application)
-  - [SDK Layer](#sdk-layer)
-- [Data Flow Diagrams](#data-flow-diagrams)
-- [Deployment Architecture](#deployment-architecture)
-- [Security Architecture](#security-architecture)
-- [Scalability Model](#scalability-model)
-- [Extension Points](#extension-points)
-- [Technology Stack Reference](#technology-stack-reference)
+- [`System Overview`](#system-overview)
+- [`Architectural Principles`](#architectural-principles)
+- [`High-Level Architecture`](#high-level-architecture)
+- [`Subsystem Architecture`](#subsystem-architecture)
+  - [`API Gateway Layer`](#api-gateway-layer)
+  - [`Model Gateway`](#model-gateway)
+  - [`Ingestion Pipeline`](#ingestion-pipeline)
+  - [`Preprocessing Layer`](#preprocessing-layer)
+  - [`Chunking System`](#chunking-system)
+  - [`Embedding Layer`](#embedding-layer)
+  - [`Vector Store Abstraction`](#vector-store-abstraction)
+  - [`Retrieval Engine`](#retrieval-engine)
+  - [`Reranking Layer`](#reranking-layer)
+  - [`Prompt Engine`](#prompt-engine)
+  - [`Memory Architecture`](#memory-architecture)
+  - [`Knowledge Graph and GraphRAG`](#knowledge-graph-and-graphrag)
+  - [`Agent System`](#agent-system)
+  - [`Agent Runtime`](#agent-runtime)
+  - [`Agent Communication Layer`](#agent-communication-layer)
+  - [`Agent-to-Agent Protocol (A2A)`](#agent-to-agent-protocol-a2a)
+  - [`Workflow Orchestration`](#workflow-orchestration)
+  - [`Tool Framework`](#tool-framework)
+  - [`Model Context Protocol (MCP)`](#model-context-protocol-mcp)
+  - [`Fine-Tuning Pipeline`](#fine-tuning-pipeline)
+  - [`Distributed Training Infrastructure`](#distributed-training-infrastructure)
+  - [`Multi-Tenancy System`](#multi-tenancy-system)
+  - [`Billing and Monetization`](#billing-and-monetization)
+  - [`Evaluation Framework`](#evaluation-framework)
+  - [`Background Processing`](#background-processing)
+  - [`Plugin Ecosystem`](#plugin-ecosystem)
+  - [`Rust Performance Engine`](#rust-performance-engine)
+  - [`Monitoring and Observability`](#monitoring-and-observability)
+  - [`Authentication and Authorization`](#authentication-and-authorization)
+  - [`Database Layer`](#database-layer)
+  - [`Frontend Application`](#frontend-application)
+  - [`SDK Layer`](#sdk-layer)
+- [`Data Flow Diagrams`](#data-flow-diagrams)
+- [`Deployment Architecture`](#deployment-architecture)
+- [`Security Architecture`](#security-architecture)
+- [`Scalability Model`](#scalability-model)
+- [`Extension Points`](#extension-points)
+- [`Technology Stack Reference`](#technology-stack-reference)
 
 ---
 
@@ -996,7 +996,7 @@ Document artifacts and model checkpoints are stored in S3-compatible object stor
 
 ## Security Architecture
 
-Full security documentation is in [SECURITY.md](SECURITY.md). Summary:
+Full security documentation is in [`SECURITY.md`](SECURITY.md). Summary:
 
 - All external communication over TLS 1.3
 - Tenant data isolated at every layer of the stack
@@ -1071,5 +1071,5 @@ NeuralCore is designed with well-defined extension points at every major integra
 ---
 <div align="center">
   
-*NeuralCore Architecture Document — Copyright (c) 2026 Sambhav Dwivedi. All Rights Reserved.*
+*NeuralCore Architecture Document — Copyright (c) 2026 Sambhav Dwivedi. Licensed under Apache-2.0.*
 </div>

@@ -8,24 +8,24 @@ NeuralCore is a production-grade AI infrastructure platform designed for enterpr
 
 ## Table of Contents
 
-- [Supported Versions](#supported-versions)
-- [Reporting a Vulnerability](#reporting-a-vulnerability)
-- [Disclosure Policy](#disclosure-policy)
-- [Security Architecture](#security-architecture)
-  - [Authentication](#authentication)
-  - [Authorization and RBAC](#authorization-and-rbac)
-  - [Tenant Isolation](#tenant-isolation)
-  - [Data Security](#data-security)
-  - [Transport Security](#transport-security)
-  - [Secret Management](#secret-management)
-  - [API Key Security](#api-key-security)
-  - [Audit Logging](#audit-logging)
-  - [Input Validation](#input-validation)
-  - [Dependency Security](#dependency-security)
-  - [Infrastructure Security](#infrastructure-security)
-- [Security Configuration for Production Operators](#security-configuration-for-production-operators)
-- [Known Limitations and Accepted Risks](#known-limitations-and-accepted-risks)
-- [Security Changelog](#security-changelog)
+- [`Supported Versions`](#supported-versions)
+- [`Reporting a Vulnerability`](#reporting-a-vulnerability)
+- [`Disclosure Policy`](#disclosure-policy)
+- [`Security Architecture`](#security-architecture)
+  - [`Authentication`](#authentication)
+  - [`Authorization and RBAC`](#authorization-and-rbac)
+  - [`Tenant Isolation`](#tenant-isolation)
+  - [`Data Security`](#data-security)
+  - [`Transport Security`](#transport-security)
+  - [`Secret Management`](#secret-management)
+  - [`API Key Security`](#api-key-security)
+  - [`Audit Logging`](#audit-logging)
+  - [`Input Validation`](#input-validation)
+  - [`Dependency Security`](#dependency-security)
+  - [`Infrastructure Security`](#infrastructure-security)
+- [`Security Configuration for Production Operators`](#security-configuration-for-production-operators)
+- [`Known Limitations and Accepted Risks`](#known-limitations-and-accepted-risks)
+- [`Security Changelog`](#security-changelog)
 
 ---
 
@@ -325,5 +325,5 @@ Security-significant changes are documented here in addition to the main CHANGEL
 
 ---
 
-*NeuralCore Security Policy — Copyright (c) 2026 Sambhav Dwivedi. All Rights Reserved.*
+*NeuralCore Security Policy — Copyright (c) 2026 Sambhav Dwivedi. Licensed under Apache-2.0.*
 </div>

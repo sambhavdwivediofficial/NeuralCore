@@ -1,49 +1,42 @@
-NEURALCORE PROPRIETARY LICENSE
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
 
 Copyright (c) 2026 Sambhav Dwivedi
 
-All Rights Reserved.
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
 
-NeuralCore and all associated materials are the exclusive property of Sambhav Dwivedi.
+    http://www.apache.org/licenses/LICENSE-2.0
 
-No rights or licenses are granted under this License, except the limited permission to submit contributions in accordance with CONTRIBUTING.md.
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
 
-No person or entity is granted any right, permission, or license to use, copy, modify, distribute, publish, sublicense, sell, lease, rent, reverse engineer, decompile, create derivative works from, commercialize, host, deploy, train on, or otherwise exploit this software or any portion thereof for any purpose whatsoever without prior written authorization from the Copyright Owner.
+-------------------------------------------------------------------------------
 
-This restriction applies to, but is not limited to:
+SCOPE
 
-* Source code
-* Binaries
-* Models and model weights
-* Training pipelines
-* APIs and SDKs
-* Documentation
-* Examples and sample code
-* Specifications
-* Configuration files
-* Infrastructure definitions
-* Architecture documentation
-* Design assets
-* Database schemas
-* All related intellectual property
+Unless explicitly noted otherwise, this license applies to all components of
+NeuralCore, including source code, APIs, SDKs, documentation, examples,
+configuration files, schemas, and related materials.
 
-Contributions may be submitted only through the official contribution process described in CONTRIBUTING.md.
+CONTRIBUTIONS
 
-Submitting a contribution does not grant any ownership, usage, distribution, modification, commercialization, or other rights to the contributor beyond those expressly stated in this License and CONTRIBUTING.md.
+Unless you explicitly state otherwise, any contribution intentionally submitted
+for inclusion in NeuralCore by you shall be under the terms and conditions of
+the Apache License, Version 2.0, without any additional terms or conditions,
+and subject to the guidelines in CONTRIBUTING.md.
 
-The Copyright Owner reserves the right to accept, reject, modify, incorporate, or remove any contribution at their sole discretion.
+TRADEMARKS
 
-By submitting a contribution, the contributor grants the Copyright Owner a perpetual, worldwide, royalty-free license to use, modify, distribute, and incorporate the contribution into NeuralCore.
+This license does not grant permission to use the trade names, trademarks,
+service marks, or product names of NeuralCore or Sambhav Dwivedi, except as
+required for reasonable and customary use in describing the origin of the work.
 
-Public availability of the Software does not grant any ownership, usage, modification, redistribution, commercialization, or other rights.
+CONTACT
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
-
-Unauthorized use, copying, modification, distribution, disclosure, or exploitation of this Software is strictly prohibited.
-
-For licensing inquiries: sambhavdwivedi@outlook.com
-
-Copyright Owner:
-Sambhav Dwivedi
-
-All Rights Reserved.
+For inquiries regarding NeuralCore: sambhavdwivedi@outlook.com

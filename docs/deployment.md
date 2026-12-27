@@ -1165,4 +1165,4 @@ curl -X PATCH http://localhost:6333/collections/my_collection \
 
 ---
 
-*For deployment support, enterprise licensing, or managed hosting inquiries, contact [deploy@neuralcore.ai](mailto:deploy@neuralcore.ai).*
+*For deployment support, enterprise licensing, or managed hosting inquiries, contact [`deploy@neuralcore.ai`](mailto:deploy@neuralcore.ai).*

@@ -7,7 +7,7 @@ name = "neuralcore"
 version = "1.1.0-dev"
 description = "Enterprise AI Infrastructure Platform — RAG, Agentic RAG, Multi-Agent Systems"
 readme = "README.md"
-license = { text = "All Rights Reserved" }
+license = { text = "Apache-2.0" }
 authors = [{ name = "Sambhav Dwivedi", email = "sambhavdwivedi@outlook.com" }]
 maintainers = [{ name = "Sambhav Dwivedi", email = "sambhavdwivedi@outlook.com" }]
 requires-python = ">=3.13"

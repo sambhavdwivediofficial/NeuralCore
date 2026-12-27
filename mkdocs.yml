@@ -4,7 +4,7 @@ site_author: Sambhav Dwivedi
 site_url: https://www.sambhavdwivedi.in
 repo_name: sambhavdwivediofficial/NeuralCore
 repo_url: https://github.com/sambhavdwivediofficial/NeuralCore
-copyright: "© 2026 Sambhav Dwivedi — All Rights Reserved"
+copyright: "© 2026 Sambhav Dwivedi — Licensed under Apache-2.0"
 
 theme:
   name: material

@@ -74,9 +74,9 @@ It also applies to public interactions where an individual is representing the p
 If you experience or witness behavior that violates this Code of Conduct, report it by contacting the project author directly:
 
 - **Sambhav Dwivedi**
-- Website: [Sambhav Dwivedi](https://www.sambhavdwivedi.in)
-- LinkedIn: [Sambhav Dwivedi](https://www.linkedin.com/in/sambhavdwivedi)
-- Email: [sambhavdwivedi@outlook.com](mailto:sambhavdwivedi@outlook.com)
+- Website: [`Sambhav Dwivedi`](https://www.sambhavdwivedi.in)
+- LinkedIn: [`Sambhav Dwivedi`](https://www.linkedin.com/in/sambhavdwivedi)
+- Email: [`sambhavdwivedi@outlook.com`](mailto:sambhavdwivedi@outlook.com)
 
 All reports will be treated with confidentiality. We will not reveal the identity of the reporter without explicit consent.
 
@@ -121,4 +121,4 @@ We expect contributors to act like the professionals they are, and to hold other
 
 ---
 
-*NeuralCore Code of Conduct — Copyright (c) 2026 Sambhav Dwivedi. All Rights Reserved.*
+*NeuralCore Code of Conduct — Copyright (c) 2026 Sambhav Dwivedi. Licensed under Apache-2.0.*

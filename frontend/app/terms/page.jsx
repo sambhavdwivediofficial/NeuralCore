@@ -17,7 +17,7 @@ const SECTIONS = [
   },
   {
     title: '2. Description of Service',
-    body: `NeuralCore is an enterprise AI infrastructure platform providing Retrieval-Augmented Generation (RAG), Agentic AI orchestration, multi-agent systems, knowledge management, model fine-tuning, and related capabilities. The Platform is provided as a software-as-a-service (SaaS) offering and may also be self-hosted under applicable license terms.`,
+    body: `NeuralCore is an enterprise AI infrastructure platform providing Retrieval-Augmented Generation (RAG), Agentic AI orchestration, multi-agent systems, knowledge management, model fine-tuning, and related capabilities. The Platform is provided as a software-as-a-service (SaaS) offering and may also be self-hosted under the Apache License, Version 2.0.`,
   },
   {
     title: '3. Account Registration',
@@ -33,7 +33,7 @@ const SECTIONS = [
   },
   {
     title: '6. Intellectual Property',
-    body: `The Platform, including all software, algorithms, designs, and documentation, is owned by Sambhav Dwivedi and protected under applicable copyright and intellectual property laws. All Rights Reserved. You may not copy, modify, distribute, sell, or lease any part of the Platform without express written permission. Feedback and suggestions you provide may be incorporated into the Platform without obligation.`,
+    body: `Copyright (c) 2026 Sambhav Dwivedi. Source code and self-hosted components are licensed under the Apache License, Version 2.0 (the "License"); you may not use those files except in compliance with the License. NeuralCore trademarks, branding, and hosted SaaS service marks remain the property of Sambhav Dwivedi. Feedback and suggestions you provide may be incorporated without obligation.`,
   },
   {
     title: '7. Billing and Payments',
