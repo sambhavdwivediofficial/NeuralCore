@@ -9,7 +9,6 @@
 <p align="center">
   <a href="https://github.com/sambhavdwivediofficial/NeuralCore/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg?style=flat-square" alt="License" /></a>
 
-  <img src="https://img.shields.io/badge/Python-3.11+-3776AB.svg?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/FastAPI-0.110-009688.svg?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Rust-Engine-DEA584.svg?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
 
