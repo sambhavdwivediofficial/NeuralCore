@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/images/logo.png" width="420" alt="NeuralCore" />
+  <img src="docs/assets/images/logo.png" width="560" alt="NeuralCore" />
 </p>
 
 <p align="center">
@@ -8,19 +8,6 @@
 
 <p align="center">
   <a href="https://github.com/sambhavdwivediofficial/NeuralCore/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg?style=flat-square" alt="License" /></a>
-
-  <img src="https://img.shields.io/badge/FastAPI-0.110-009688.svg?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Rust-Engine-DEA584.svg?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-
-  <img src="https://img.shields.io/badge/Vector%20Stores-6%20Backends-informational.svg?style=flat-square" alt="Vector Stores" />
-  <img src="https://img.shields.io/badge/Embeddings-Multi%20Provider-00CED1.svg?style=flat-square" alt="Embeddings" />
-
-  <img src="https://img.shields.io/badge/Docker-Ready-2496ED.svg?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-Native-326CE5.svg?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Terraform-Supported-7B42BC.svg?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/Deployment-Cloud%20Native-1E90FF.svg?style=flat-square" alt="Deployment" />
-
-  <img src="https://img.shields.io/badge/Monitoring-Prometheus%20%2B%20Grafana-E6522C.svg?style=flat-square" alt="Monitoring" />
 
   <a href="https://www.sambhavdwivedi.in">
     <img src="https://img.shields.io/badge/Developer-Sambhav%20Dwivedi-0A66C2.svg?style=flat-square" alt="AI-Engineer" />
